@@ -1335,7 +1335,27 @@
       "companyName":"Prayagraj - Shree Satvi Jewellers (SSJ)",
       "sProgramKey":"28",
       "isSkipOtp":true
+   },   
+   "BHBRO1":{
+      "padmBaseUrl":"http://192.168.231.2:8080",
+      "companyName":"BHIMA AND BROTHER BULLION (P) LTD",
+      "sProgramKey":"25438546789662977",
+      "isSkipOtp":true
    },
+   "CGJW1":{
+      "padmBaseUrl":"https://citygold.acmepadm.com:8443",
+      "companyName":"City Gold Jewellers",
+      "sProgramKey":"25438546789662975",
+      "isSkipOtp":true
+   },
+      "NLSJ1":{
+      "padmBaseUrl":"https://nj.acmepadm.com:8443",
+      "companyName":"NEETA JEWELLERS JEWELUXE",
+      "sProgramKey":"25438546789662977",
+      "isSkipOtp":true
+   },
+
+   
    "Infinity Pos Urls":"Add Infinity Pos Urls Here....",
    "OMRSJ1":{
       "padmBaseUrl":"http://192.168.1.24:1005",
