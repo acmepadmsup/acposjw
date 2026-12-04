@@ -150,6 +150,12 @@
       "sProgramKey":"2829",
       "isSkipOtp":true
    },
+    "56":{
+      "padmBaseUrl":"http://172.16.2.102:8080",
+      "companyName":"Video Testing",
+      "sProgramKey":"8759631475669216878",
+      "isSkipOtp":true,
+    },
    "nac131":{
       "padmBaseUrl":"http://172.16.2.102:8080",
       "companyName":"Nac 131",
