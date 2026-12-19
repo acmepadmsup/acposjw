@@ -824,7 +824,7 @@
       "isSkipOtp":true
    },
    "PNGR":{
-      "padmBaseUrl":"https://revapadm.com:8551",
+      "padmBaseUrl":"https://revapadm.com:8553",
       "companyName":"PNGS Reva Diamond Jewellery Limited",
       "sProgramKey":"11",
       "isSkipOtp":true
