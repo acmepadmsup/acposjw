@@ -1222,6 +1222,12 @@
       "sProgramKey":"25438546789662976",
       "isSkipOtp":true
    },
+   "RAMJW1":{
+      "padmBaseUrl":"http://10.10.21.252:8080",
+      "companyName":"Shriram Jewellers Gurugaon",
+      "sProgramKey":"25438546789662976",
+      "isSkipOtp":true
+   },
    "ATDJS":{
       "padmBaseUrl":"https://atsons.acmepadm.com:8443",
       "companyName":"ANOPCHAND TILOKCHAND JEWELLERS & SONS PVT LTD",
